@@ -6,6 +6,16 @@
         "nobel:2026:chemistry:background"
       ],
       "sha256": "b876d6118a54111f24021ba8b39ba8ee93680e29195e154f00cd4891bbe02537"
+    },
+    {
+      "date": "2026-12-04",
+      "source_ids": [
+        "arxiv:2612.04231",
+        "arxiv:2612.04361",
+        "doi:10.1080/14017431.2026.2751272",
+        "pubmed:42886340"
+      ],
+      "sha256": "dc37a2baa539678362a6a4cfe33bd937c6e127944d4eccc0031924185534b31b"
     }
   ]
 }
