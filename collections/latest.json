@@ -1,17 +1,8 @@
 {
-  "date": "2026-12-10",
-  "collected_at": "2026-12-10T21:00:52+09:00",
-  "path": "2026-12-10/21355585ea46b4d7/evidence.json",
-  "count": 31,
-  "source_errors": [
-    {
-      "source": "robotics",
-      "error": "export.arxiv.org: HTTP 429"
-    },
-    {
-      "source": "ai_mind",
-      "error": "export.arxiv.org: HTTP 429"
-    }
-  ],
-  "sha256": "21355585ea46b4d7d20e62b54999acdc91c1091ea6bb8123f467d209fa2cc1e5"
+  "date": "2026-12-17",
+  "collected_at": "2026-12-17T12:53:11+09:00",
+  "path": "2026-12-17/5ffe2282d1e30331/evidence.json",
+  "count": 55,
+  "source_errors": [],
+  "sha256": "5ffe2282d1e3033136fdb51c812b8ae4e693babada3ae690526f2f7fa544d816"
 }
