@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
-  "collected_at": "2026-12-17T12:53:11+09:00",
-  "path": "2026-12-17/5ffe2282d1e30331/evidence.json",
+  "date": "2026-12-24",
+  "collected_at": "2026-12-24T13:05:12+09:00",
+  "path": "2026-12-24/8675a38ee97cd419/evidence.json",
   "count": 55,
   "source_errors": [],
-  "sha256": "5ffe2282d1e3033136fdb51c812b8ae4e693babada3ae690526f2f7fa544d816"
+  "sha256": "8675a38ee97cd41918bd25ee2168305fb1de01ee168aa0996e64e0beea51d65f"
 }
